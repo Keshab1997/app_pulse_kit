@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "update": {
+    "latestVersion": "1.2.0",
+    "latestBuildNumber": 12,
+    "minSupportedVersion": "1.0.0",
+    "minSupportedBuildNumber": 1,
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.example.yourapp",
+    "iosUrl": "https://apps.apple.com/app/id000000000",
+    "title": "New update available",
+    "message": "Update now for faster sync, Bangla improvements, and bug fixes.",
+    "whatsNew": [
+      "Faster offline startup",
+      "Improved dark mode contrast",
+      "Bug fixes and stability improvements"
+    ]
+  },
+  "maintenance": {
+    "enabled": false,
+    "title": "Scheduled Maintenance",
+    "message": "We are upgrading our servers. Please check back in a few minutes.",
+    "estimatedEndAt": null,
+    "supportUrl": null,
+    "allowRetry": true
+  },
+  "notices": [
+    {
+      "id": "welcome-v12",
+      "title": "New feature live!",
+      "message": "Export your data anytime from Settings -> Backup.",
+      "severity": "info",
+      "dismissible": true,
+      "actionLabel": "Learn more",
+      "actionUrl": "https://github.com/Keshab1997",
+      "startsAt": "2026-01-01T00:00:00Z",
+      "expiresAt": "2027-12-31T23:59:59Z",
+      "minVersion": "1.0.0",
+      "maxVersion": null
+    }
+  ],
+  "flags": {
+    "enable_ai_scan": true,
+    "show_ads": true,
+    "free_daily_limit": 5,
+    "promo_banner_code": "WELCOME50"
+  }
+}

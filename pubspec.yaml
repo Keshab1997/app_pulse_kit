@@ -1,0 +1,32 @@
+name: app_pulse_kit
+description: Drop-in Flutter kit for zero-cost remote app updates (soft & force), maintenance mode, scheduled in-app notices, and feature flags with built-in EN/BN UI.
+version: 0.1.0
+homepage: https://github.com/Keshab1997/app_pulse_kit
+repository: https://github.com/Keshab1997/app_pulse_kit
+issue_tracker: https://github.com/Keshab1997/app_pulse_kit/issues
+topics:
+  - remote-config
+  - app-update
+  - feature-flags
+  - maintenance
+  - flutter
+
+environment:
+  sdk: ^3.3.0
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  package_info_plus: '>=8.0.0 <11.0.0'
+  shared_preferences: ^2.2.2
+  url_launcher: ^6.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
