@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../controller/app_pulse_controller.dart';
 import '../models/pulse_notice.dart';
 import '../models/pulse_strings.dart';
+import '../pulse_status_tokens.dart';
 import 'url_helper.dart';
 
 /// Custom builder for rendering a [PulseNotice].
@@ -211,7 +212,7 @@ class _NoticePalette {
           icon: Icons.campaign_rounded,
         );
       case PulseNoticeSeverity.success:
-        final green = isDark ? const Color(0xFF4ADE80) : const Color(0xFF15803D);
+        final green = PulseStatusTokens.success(colors.brightness);
         return _NoticePalette(
           background: green.withValues(alpha: isDark ? 0.16 : 0.11),
           border: green.withValues(alpha: 0.35),
@@ -220,7 +221,7 @@ class _NoticePalette {
           icon: Icons.check_circle_rounded,
         );
       case PulseNoticeSeverity.warning:
-        final amber = isDark ? const Color(0xFFFBBF24) : const Color(0xFFB45309);
+        final amber = PulseStatusTokens.warning(colors.brightness);
         return _NoticePalette(
           background: amber.withValues(alpha: isDark ? 0.18 : 0.12),
           border: amber.withValues(alpha: 0.4),
